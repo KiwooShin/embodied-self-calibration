@@ -110,15 +110,15 @@ A daily repository workflow audits the teaching traces and manuscript tables, ch
 
 <!-- daily-review:start -->
 
-Completed **17 of 28** follow-up noise seeds.
+Completed **18 of 28** follow-up noise seeds.
 
 | Frame noise | Paired starts | Peak passed | Median then peak passed | Gained | Lost |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2 mm | 459 | 276 | 234 | 21 | 63 |
-| 4 mm | 459 | 225 | 255 | 87 | 57 |
+| 2 mm | 486 | 291 | 243 | 21 | 69 |
+| 4 mm | 486 | 243 | 267 | 87 | 63 |
 
-[Latest raw paired replication](results/replications/seed-116.json).
-Next seed: **117**.
+[Latest raw paired replication](results/replications/seed-117.json).
+Next seed: **118**.
 
 <!-- daily-review:end -->
 
